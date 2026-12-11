@@ -1,6 +1,6 @@
 <div align="center">
 
-# Khawaja Dawood
+<a href="https://portfolio-henna-pi-8mfe457dqv.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:123846,100:22D3EE&amp;height=210&amp;section=header&amp;text=Khawaja%20Dawood&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Self-taught%20developer%20from%20Pakistan&amp;descSize=17&amp;descColor=C9D1D9&amp;descAlignY=57&amp;animation=fadeIn" alt="Khawaja Dawood — self-taught developer from Pakistan" width="100%"></a>
 
 **Self-taught developer from Pakistan · Co-founder of HADX LABS**
 
@@ -17,6 +17,16 @@ I build websites, mobile apps, AI agents, bots, and practical developer tools. A
 I like connecting useful pieces into systems: AI agents, bots, automations, and API tools that work together. I also build customer-facing websites and apps, and make my own designs rather than copying someone else's.
 
 **Build areas:** web experiences · mobile apps · AI agents & bots · Python and TypeScript scripts · automation · API tools
+
+## Portfolio: Simple or 3D — your choice
+
+The portfolio gives you two ways to explore. **Simple** keeps the work clear and straightforward. Want the more visual experience? Switch the **3D** toggle on and explore the 3D version; turn it off whenever you want to return to Simple. One portfolio, two ways to browse—pick the one that feels right.
+
+<div align="center">
+
+[Open the portfolio and choose your view →](https://portfolio-henna-pi-8mfe457dqv.vercel.app/)
+
+</div>
 
 ## Featured work
 
@@ -60,12 +70,12 @@ Connected AI agents, automation bots, and practical Python and TypeScript tools.
 ## Tech & build areas
 
 <p>
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=22D3EE" alt="TypeScript">
-<img src="https://img.shields.io/badge/Web%20Apps-0D1117?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF" alt="Web apps">
-<img src="https://img.shields.io/badge/Mobile%20Apps-0D1117?style=for-the-badge&logo=android&logoColor=2DD4BF" alt="Mobile apps">
-<img src="https://img.shields.io/badge/AI%20Agents-0D1117?style=for-the-badge&logo=openai&logoColor=22D3EE" alt="AI agents">
-<img src="https://img.shields.io/badge/Automation-0D1117?style=for-the-badge&logo=githubactions&logoColor=FB7185" alt="Automation">
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=22D3EE" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=22D3EE" alt="TypeScript">
+<img src="https://img.shields.io/badge/Web%20Apps-0D1117?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=2DD4BF" alt="Web apps">
+<img src="https://img.shields.io/badge/Mobile%20Apps-0D1117?style=for-the-badge&amp;logo=android&amp;logoColor=2DD4BF" alt="Mobile apps">
+<img src="https://img.shields.io/badge/AI%20Agents-0D1117?style=for-the-badge&amp;logo=openai&amp;logoColor=22D3EE" alt="AI agents">
+<img src="https://img.shields.io/badge/Automation-0D1117?style=for-the-badge&amp;logo=githubactions&amp;logoColor=FB7185" alt="Automation">
 </p>
 
 ## GitHub stats
@@ -90,9 +100,3 @@ Connected AI agents, automation bots, and practical Python and TypeScript tools.
 Available for freelance and custom projects. Tell me the idea and we can figure out a useful first step.
 
 **Email:** [Khawajad02@gmail.com](mailto:Khawajad02@gmail.com) · **Fiverr:** [Message me](https://www.fiverr.com/s/mmzXaoz) · **Instagram:** [@khawaja_dawood.11](https://www.instagram.com/khawaja_dawood.11/)
-
-<div align="center">
-
-[Open my portfolio →](https://portfolio-henna-pi-8mfe457dqv.vercel.app/)
-
-</div>
