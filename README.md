@@ -1,12 +1,16 @@
 <div align="center">
 
-<a href="https://portfolio-henna-pi-8mfe457dqv.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:123846,100:22D3EE&amp;height=210&amp;section=header&amp;text=Khawaja%20Dawood&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Self-taught%20developer%20from%20Pakistan&amp;descSize=17&amp;descColor=C9D1D9&amp;descAlignY=57&amp;animation=fadeIn" alt="Khawaja Dawood — self-taught developer from Pakistan" width="100%"></a>
-
-**Self-taught developer from Pakistan · Co-founder of HADX LABS**
+<a href="https://portfolio-henna-pi-8mfe457dqv.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,45:123846,100:22D3EE&amp;height=210&amp;section=header&amp;text=Khawaja%20Dawood&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=Developer%20from%20Pakistan%20and%20co-founder%20of%20HADX%20LABS&amp;descSize=16&amp;descColor=C9D1D9&amp;descAlignY=57&amp;animation=fadeIn" alt="Khawaja Dawood — developer from Pakistan and co-founder of HADX LABS" width="100%"></a>
 
 I build websites, mobile apps, AI agents, bots, and practical developer tools. A lot of my work happens on my phone—which keeps mobile usability front of mind.
 
-[Portfolio](https://portfolio-henna-pi-8mfe457dqv.vercel.app/) · [GitHub](https://github.com/nodeacammando-cyber) · [Email](mailto:Khawajad02@gmail.com) · [Instagram](https://www.instagram.com/khawaja_dawood.11/) · [Fiverr](https://www.fiverr.com/s/mmzXaoz)
+<p>
+<a href="https://portfolio-henna-pi-8mfe457dqv.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&amp;logo=vercel&amp;logoColor=0D1117" alt="Portfolio"></a>&nbsp;
+<a href="https://github.com/nodeacammando-cyber"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>&nbsp;
+<a href="mailto:Khawajad02@gmail.com"><img src="https://img.shields.io/badge/Email-2DD4BF?style=for-the-badge&amp;logo=gmail&amp;logoColor=0D1117" alt="Email"></a>&nbsp;
+<a href="https://www.instagram.com/khawaja_dawood.11/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>&nbsp;
+<a href="https://www.fiverr.com/s/mmzXaoz"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&amp;logo=fiverr&amp;logoColor=white" alt="Fiverr"></a>
+</p>
 
 </div>
 
@@ -24,7 +28,7 @@ The portfolio gives you two ways to explore. **Simple** keeps the work clear and
 
 <div align="center">
 
-[Open the portfolio and choose your view →](https://portfolio-henna-pi-8mfe457dqv.vercel.app/)
+<a href="https://portfolio-henna-pi-8mfe457dqv.vercel.app/"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-22D3EE?style=for-the-badge&amp;logo=vercel&amp;logoColor=0D1117" alt="Open portfolio and choose your view"></a>
 
 </div>
 
